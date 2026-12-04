@@ -737,31 +737,33 @@ export const siteData = {
     },
   ],
   navigation: [
-    { name: "Home", href: "#home" },
-    { name: "Services", href: "#services" },
-    { name: "Industries", href: "#industries" },
-    { name: "Capabilities", href: "#capabilities" },
-    { name: "About", href: "#about" },
+    { name: "Home", href: "/" },
+    { name: "Services", href: "/services" },
+    { name: "Industries", href: "/industries" },
+    { name: "Work", href: "/work" },
+    { name: "About", href: "/about" },
+    { name: "Insights", href: "/insights" },
     { name: "Contact", href: "/contact" },
   ],
   footer: {
     quickLinks: [
-      { name: "About Us", href: "#about" },
-      { name: "Our Services", href: "#services" },
-      { name: "Capabilities", href: "#capabilities" },
+      { name: "Home", href: "/" },
+      { name: "Work", href: "/work" },
+      { name: "About Us", href: "/about" },
+      { name: "Insights", href: "/insights" },
       { name: "Contact", href: "/contact" },
     ],
     services: [
-      { name: "Web Development", href: "#web-development" },
-      { name: "Mobile Apps", href: "#mobile-development" },
-      { name: "AI Solutions", href: "#ai-solutions" },
-      { name: "Cloud Services", href: "#cloud-services" },
+      { name: "Web Development", href: "/services" },
+      { name: "Mobile Apps", href: "/services" },
+      { name: "AI Solutions", href: "/services" },
+      { name: "Cloud Services", href: "/services" },
     ],
     industries: [
-      { name: "Healthcare", href: "#healthcare" },
-      { name: "FinTech", href: "#fintech" },
-      { name: "E-commerce", href: "#ecommerce" },
-      { name: "Education", href: "#education" },
+      { name: "Healthcare", href: "/industries" },
+      { name: "FinTech", href: "/industries" },
+      { name: "E-commerce", href: "/industries" },
+      { name: "Education", href: "/industries" },
     ],
     social: [
       { name: "Twitter", href: "#", icon: <Twitter className="w-5 h-5" /> },
@@ -787,3 +789,64 @@ export const siteData = {
     ],
   },
 };
+
+// v2: FAQ — answers drawn only from the data already in siteData.
+export const faqItems = [
+  {
+    q: "What does SuperSoft actually build?",
+    a: "Web applications, mobile apps for iOS and Android, AI solutions and custom agents, cloud infrastructure, and tailored enterprise software — the six services on our Services page, each with the stack we use to deliver it.",
+  },
+  {
+    q: "Do you work with startups as well as larger companies?",
+    a: "Yes. Startups are one of our six industries — 200 startup projects so far, including the QuickStart MVP — alongside healthcare, FinTech, e-commerce, education, and travel.",
+  },
+  {
+    q: "How do we start a project?",
+    a: "Tell us about it through the contact form or by emailing hello@supersoft.com. The form opens your email app with your message addressed to us — nothing is submitted to a hidden system.",
+  },
+  {
+    q: "What technologies do you use?",
+    a: "Next.js, React, React Native, Node.js, TypeScript, OpenAI APIs, TensorFlow, PyTorch, AWS, Azure, Google Cloud, Docker, Kubernetes, and Figma — the full list is on the Services and About pages.",
+  },
+  {
+    q: "How quickly will you reply?",
+    a: "Our average response time is 48 hours, with 24/7 support available once a project is underway.",
+  },
+];
+
+// v2: Insights — case-study notes tied to real SuperSoft projects and
+// testimonials. No invented dates, clients, or metrics.
+export const insights = [
+  {
+    slug: "healthplus-patient-engagement",
+    kind: "Case note — Healthcare",
+    title: "HealthPlus: what a 300% lift in patient engagement actually took",
+    summary:
+      "A telemedicine platform, rebuilt with compliance in mind — and the work behind Sarah Johnson's 300% patient-engagement result.",
+    project: "HealthPlus Platform",
+  },
+  {
+    slug: "shopsmart-personalisation-conversion",
+    kind: "Case note — E-commerce",
+    title: "ShopSmart: personalisation that lifted conversion 45%",
+    summary:
+      "AI-powered recommendations and inventory management, and what Emily Rodriguez's team changed to get a 45% conversion lift.",
+    project: "ShopSmart E-commerce",
+  },
+  {
+    slug: "finflow-secure-banking-app",
+    kind: "Case note — FinTech",
+    title: "FinFlow: shipping a secure banking app without slowing down",
+    summary:
+      "Real-time transactions and AI-powered insights, delivered with a security-first approach — in Michael Chen's words, a game-changer for FinFlow.",
+    project: "FinFlow Banking App",
+  },
+  {
+    slug: "quickstart-mvp-to-funded",
+    kind: "Guide — Startups",
+    title: "From MVP to funded: how QuickStart shipped in record time",
+    summary:
+      "Speed without cutting quality — how an agile build helped a startup founder secure funding, in David Kim's words.",
+    project: "QuickStart MVP",
+  },
+];

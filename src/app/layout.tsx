@@ -1,26 +1,33 @@
-
-
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Bricolage_Grotesque, Manrope, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 import ChatBot from "@/components/ChatBot";
 
-const inter = Inter({
-  variable: "--font-inter",
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const plexMono = IBM_Plex_Mono({
+  variable: "--font-plex-mono",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "SuperSoft - Building the Future of Software",
+  title: "SuperSoft — Products shipped, not promised",
   description:
-    "SuperSoft is a full-service software engineering company offering cutting-edge solutions across web, mobile, and AI technologies.",
+    "SuperSoft is a software engineering company that ships real products — web, mobile, and AI — with enterprise delivery discipline.",
   keywords: [
     "software development",
     "web development",
@@ -29,9 +36,9 @@ export const metadata: Metadata = {
     "cloud services",
   ],
   openGraph: {
-    title: "SuperSoft - Building the Future of Software",
+    title: "SuperSoft — Products shipped, not promised",
     description:
-      "Full-service software engineering company offering web, mobile, and AI solutions.",
+      "Software engineering that ships real products — web, mobile, and AI.",
     type: "website",
   },
 };
@@ -42,11 +49,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en">
       <body
-        className={`${inter.variable} ${jetbrainsMono.variable} antialiased`}
+        className={`${bricolage.variable} ${manrope.variable} ${plexMono.variable} antialiased`}
       >
-        {children}
+        <Header />
+        <main>{children}</main>
+        <Footer />
 
         {/* AI Lead Chatbot — floats on all pages */}
         <ChatBot />
